@@ -1,4 +1,5 @@
 Welcome to the 2014-semi wiki!
 
-## Pages
-* [Links](https://github.com/start-jsk/2014-semi/wiki/Links)
+# Pages
+## [Links](https://github.com/start-jsk/2014-semi/wiki/Links)
+Picking Challenge, Baxter Docs, メーリスなどのリンクリストです。
