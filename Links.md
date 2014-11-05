@@ -1,3 +1,6 @@
+## Amazon picking challenge
+* [Amazon Picking Challenge](http://amazonpickingchallenge.org/)
+
 ## Baxterドキュメント
 * [Baxter sdk wiki](http://sdk.rethinkrobotics.com/wiki/Main_Page)
     * [基礎事項](http://sdk.rethinkrobotics.com/wiki/Foundations)
