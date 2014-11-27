@@ -1,4 +1,12 @@
-# Real Env
+# Env Setup
+
+## Simulation
+```bash
+$ ./baxter.sh sim
+$ roslaunch baxter_gazebo baxter_empty_world.launch
+```
+
+## Real
 ```bash
 $ sudo ntpdate baxter.jsk.imi.i.u-tokyo.ac.jp
 $ ./baxter.sh
@@ -7,10 +15,7 @@ $ rossetip
 ```
 
 # Simulation Env
-```bash
-$ ./baxter.sh sim
-$ roslaunch baxter_gazebo baxter_empty_world.launch
-```
+
 
 # Launch files
 
