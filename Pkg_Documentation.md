@@ -14,9 +14,6 @@ $ source `rospack find jsk_tools`/src/bashrc.ros
 $ rossetip
 ```
 
-# Simulation Env
-
-
 # Launch files
 
 ## gazebo
