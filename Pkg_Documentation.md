@@ -1,7 +1,7 @@
 Env Setup
 ---
 
-Simulation
+### Simulation Env
 ```bash
 $ ./baxter.sh sim
 $ roslaunch baxter_gazebo baxter_empty_world.launch
@@ -9,7 +9,7 @@ $ roslaunch jsk_2014_picking_challenge empty_kiva.launch # baxter + kiva
 $ roslaunch jsk_2014_picking_challenge item_test.launch # baxter + kiva + items
 ```
 
-Real
+### Real Env
 ```bash
 $ sudo ntpdate baxter.jsk.imi.i.u-tokyo.ac.jp
 $ ./baxter.sh
@@ -21,34 +21,36 @@ Create Motion
 ---
 
 ### Move left arm
-topic: /semi/move_left_arm_server
-node: move_left_arm_server
-test scripts: test_move_left_arm_client.py
+topic: /semi/move_left_arm_server  
+node: move_left_arm_server  
+test scripts: test_move_left_arm_client.py  
 ```bash
 $ rosrun jsk_2014_picking_challenge move_left_arm_server.py
 ```
 
 ### Move right arm
-service: /semi/move_right_arm_server
-node: move_left_arm_server
-test scripts: test_move_right_arm_client.py
+service: /semi/move_right_arm_server  
+node: move_left_arm_server  
+test scripts: test_move_right_arm_client.py  
 ```bash
 $ rosrun jsk_2014_picking_challenge move_right_arm_server.py
 ```
 
 Archives
 ---
+
 ### Move left arm
-topic: /semi/move_left_arm_chatter
-node: move_left_arm_listener
-test scripts: test_move_left_arm_listener.py
+topic: /semi/move_left_arm_chatter  
+node: move_left_arm_listener  
+test scripts: test_move_left_arm_listener.py  
 ```bash
 $ rosrun jsk_2014_picking_challenge move_left_arm_listener.py
 ```
+
 ### Move right arm
-topic: /semi/move_right_arm_chatter
-node: move_right_arm_listener
-test scripts: test_move_right_arm_listener.py
+topic: /semi/move_right_arm_chatter  
+node: move_right_arm_listener  
+test scripts: test_move_right_arm_listener.py  
 ```bash
 $ rosrun jsk_2014_picking_challenge test_move_right_arm_talker.py # test for move_right_arm_listener.py
 ```
