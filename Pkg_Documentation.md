@@ -13,7 +13,7 @@ $ roslaunch jsk_2014_picking_challenge item_test.launch # baxter + kiva + items
 ```bash
 $ sudo ntpdate baxter.jsk.imi.i.u-tokyo.ac.jp
 $ source `rospack find jsk_tools`/src/bashrc.ros
-$ rossetrobot baxter.jsk.imi.i.u-tokyo.ac.jp  # or baxter.sh
+$ rossetrobot baxter.jsk.imi.i.u-tokyo.ac.jp  # or ./baxter.sh
 $ rossetip
 ```
 
