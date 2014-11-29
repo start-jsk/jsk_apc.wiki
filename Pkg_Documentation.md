@@ -20,26 +20,35 @@ $ rossetip
 Create Motion
 ---
 
+### Move left arm
+topic: /semi/move_left_arm_server
+node: move_left_arm_server
+test scripts: test_move_left_arm_client.py
 ```bash
-# Move left arm
-# topic: /semi/move_left_arm_server
-# node: move_left_arm_server
-# test scripts: test_move_left_arm_client.py
 $ rosrun jsk_2014_picking_challenge move_left_arm_server.py
-# Move right arm
-# topic: /semi/move_right_arm_server
-# node: move_left_arm_server
-# test scripts: test_move_right_arm_client.py
+```
+
+### Move right arm
+service: /semi/move_right_arm_server
+node: move_left_arm_server
+test scripts: test_move_right_arm_client.py
+```bash
 $ rosrun jsk_2014_picking_challenge move_right_arm_server.py
 ```
 
 Archives
 ---
-
+### Move left arm
+topic: /semi/move_left_arm_chatter
+node: move_left_arm_listener
+test scripts: test_move_left_arm_listener.py
 ```bash
-$ # Move arms (topic)
-$ rosrun jsk_2014_picking_challenge move_left_arm_listener.py # /semi/move_left_arm_chatter
-$ rosrun jsk_2014_picking_challenge test_move_left_arm_talker.py # test for move_left_arm_listener.py
-$ rosrun jsk_2014_picking_challenge move_right_arm_listener.py # /semi/move_right_arm_chatter
+$ rosrun jsk_2014_picking_challenge move_left_arm_listener.py
+```
+### Move right arm
+topic: /semi/move_right_arm_chatter
+node: move_right_arm_listener
+test scripts: test_move_right_arm_listener.py
+```bash
 $ rosrun jsk_2014_picking_challenge test_move_right_arm_talker.py # test for move_right_arm_listener.py
 ```
