@@ -24,7 +24,7 @@ $ roslaunch jsk_2014_picking_challenge empty_kiva.launch
 
 # Topic (listener & talker model)
 
-## /semi/move_left_arm_chatter
+## /semi/move_left_arm_chatter, /semi/move_right_arm_chatter
 ```bash
 $ rosrun jsk_2014_picking_challenge move_left_arm_listener.py
 $ rosrun jsk_2014_picking_challenge test_move_left_arm_talker.py
