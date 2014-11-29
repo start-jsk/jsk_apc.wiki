@@ -4,7 +4,7 @@ Env Setup
 ### Simulation Env
 ```bash
 $ ./baxter.sh sim
-$ roslaunch baxter_gazebo baxter_empty_world.launch
+$ roslaunch baxter_gazebo baxter_empty_world.launch # baxter only
 $ roslaunch jsk_2014_picking_challenge empty_kiva.launch # baxter + kiva
 $ roslaunch jsk_2014_picking_challenge item_test.launch # baxter + kiva + items
 ```
