@@ -21,8 +21,10 @@ Create Motion
 ---
 
 ```bash
-$ # Move left arm
-$ rosrun jsk_2014_picking_challenge move_left_arm_server.py # /semi/move_left_arm_server
+# Move left arm
+# topic: /semi/move_left_arm_server
+$ rosrun jsk_2014_picking_challenge move_left_arm_server.py
+
 $ rosrun jsk_2014_picking_challenge test_move_left_arm_client.py # test for move_left_arm_server.py
 $ # Move right arm
 $ rosrun jsk_2014_picking_challenge move_right_arm_server.py # /semi/move_right_arm_server
