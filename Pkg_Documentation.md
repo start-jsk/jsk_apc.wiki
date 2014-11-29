@@ -52,5 +52,5 @@ topic: /semi/move_right_arm_chatter
 node: move_right_arm_listener  
 test scripts: test_move_right_arm_listener.py  
 ```bash
-$ rosrun jsk_2014_picking_challenge test_move_right_arm_talker.py # test for move_right_arm_listener.py
+$ rosrun jsk_2014_picking_challenge test_move_right_arm_talker.py
 ```
