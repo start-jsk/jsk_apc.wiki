@@ -1,4 +1,4 @@
-Systen Diagram
+System Diagram
 ---
 https://docs.google.com/presentation/d/1GzXaNuXzJF_OUnuTSdu-CJ9CljfHD8_SApEdvVJtE2g/edit#slide=id.p
 
